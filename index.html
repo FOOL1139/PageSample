@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ 优雅简约页面 ✨</title>
+    <style>
+        /* 1. 基础重置与排版 */
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; /* 现代无衬线字体 */
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f9fc; /* 极浅灰蓝背景 */
+            color: #333; /* 标准深灰色文字 */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* 2. 主容器样式 */
+        .container {
+            width: 90%;
+            max-width: 800px;
+            padding: 40px 60px;
+            background-color: #ffffff; /* 纯白内容区域 */
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05); /* 柔和阴影 */
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        .container:hover {
+            transform: translateY(-3px); /* 悬停轻微提升效果 */
+        }
+
+        /* 3. 头部样式 */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e0e0e0; /* 细分隔线 */
+        }
+
+        h1 {
+            font-size: 2.5em;
+            font-weight: 300; /* 轻盈的字体粗细 */
+            color: #4a90e2; /* 优雅的蓝色主题 */
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+        }
+
+        p.subtitle {
+            font-size: 1.1em;
+            color: #888;
+            margin: 0;
+        }
+
+        /* 4. 内容部分样式 */
+        .content section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-size: 1.6em;
+            font-weight: 400;
+            color: #555;
+            border-left: 3px solid #4a90e2; /* 侧边强调线 */
+            padding-left: 15px;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        li {
+            padding: 8px 0;
+            border-bottom: 1px dotted #e0e0e0;
+            color: #666;
+        }
+
+        li:last-child {
+            border-bottom: none;
+        }
+        
+        /* 5. 按钮/动作样式 */
+        .action-button {
+            display: inline-block;
+            padding: 10px 25px;
+            margin-top: 20px;
+            border: 2px solid #4a90e2;
+            border-radius: 5px;
+            background-color: #ffffff;
+            color: #4a90e2;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .action-button:hover {
+            background-color: #4a90e2;
+            color: #ffffff;
+            box-shadow: 0 5px 15px rgba(74, 144, 226, 0.4);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>致简生活</h1>
+            <p class="subtitle">Less is more, 专注于核心价值</p>
+        </header>
+
+        <div class="content">
+            <section>
+                <h2>📝 设计哲学</h2>
+                <p>优雅的设计在于克制和细节。我们采用中性色调，结合一丝活泼的主题色，确保信息传达清晰且不失品味。留白是本页面的灵魂。</p>
+            </section>
+
+            <section>
+                <h2>🚀 核心特性</h2>
+                <ul>
+                    <li>✅ 极简主义布局，提供最佳阅读体验。</li>
+                    <li>✅ 响应式设计，在任何设备上都表现完美。</li>
+                    <li>✅ 柔和的阴影和色彩，视觉舒适。</li>
+                    <li>✅ 专注于内容本身，无干扰元素。</li>
+                </ul>
+            </section>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="#" class="action-button">开始探索</a>
+        </div>
+    </div>
+
+</body>
+</html>
